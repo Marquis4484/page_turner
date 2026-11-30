@@ -8,11 +8,12 @@ const MusicToggle = () => {
 
 
    
-  
+ 
+
   useEffect(() => {
     const audio = new Audio("/audio/home-theme.mp3");
     audio.loop = true;
-    audio.volume = 0.4;
+    audio.volume = 0.3;
     audioRef.current = audio;
     return () => audio.pause(); //stop music when leaving the page
   }, []);
